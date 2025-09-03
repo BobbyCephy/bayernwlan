@@ -1,0 +1,21 @@
+[project]
+name = "bayernwlan"
+description = "Automatically login to BayernWLAN"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "Robert Kampf", email = "Robert.Kampf@gmx.de"}]
+dependencies = ["requests"]
+dynamic = ["version"]
+
+[project.urls]
+"Homepage" = "https://github.com/BobbyCephy/bayernwlan"
+
+[project.gui-scripts]
+bayernwlan = "bayernwlan:main"
+
+[build-system]
+requires = ["setuptools", "setuptools-git-versioning"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools-git-versioning]
+enabled = true
